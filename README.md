@@ -181,6 +181,8 @@ _Note Template_ is designed for tasks like:
 > [How to write →](docs/about-note-template.md#write-note-template)
 >
 > [How to share →](docs/about-note-template.md#share-your-template)
+>
+> 💡 Looking for a ready-to-use academic reading note template with auto-extracted annotations? [See BN_format →](docs/BN_format.md)
 
 <div align=center><img src="https://github.com/user-attachments/assets/62e1438f-7910-4f57-ad88-c6a41dd9addf" width="800px"></img></div>
 
